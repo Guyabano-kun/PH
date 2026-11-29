@@ -24,7 +24,7 @@
 <!-- distant Boracay coastline -->
 <path d="M0 365 Q160 310 290 340 Q390 355 490 315 Q590 278 690 325 L760 410 H0Z" fill="#74a77e"/>
 <path d="M0 388 Q175 340 320 366 Q455 389 590 340 L680 415 H0Z" fill="#e8d6a8"/>
-<g opacity=".7" fill="#2e755f"><circle cx="110" cy="323" r="32"/><circle cx="155" cy="315" r="38"/><circle cx="205" cy="333" r="29/><circle cx="550" cy="314" r="36"/></g>
+<g opacity=".7" fill="#2e755f"><circle cx="110" cy="323" r="32"/><circle cx="155" cy="315" r="38"/><circle cx="205" cy="333" r="29"/><circle cx="550" cy="314" r="36"/></g>
 <!-- four stage cards -->
 <g filter="url(#shadow)">
  <rect x="55" y="545" width="350" height="285" rx="26" fill="url(#panel)"/>
