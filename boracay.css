@@ -383,3 +383,21 @@ body.map-screen-open #back-to-top{display:none!important}
 .planning-section .planning-tile:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
 @media(max-width:1100px){.planning-section .planning-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:520px){.planning-section .planning-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.planning-section .planning-tile{min-height:205px;padding:15px;border-radius:5px 16px}.planning-section .planning-tile h2{font-size:1.02rem;line-height:1.2}.planning-section .planning-tile p{font-size:.8rem;line-height:1.4}}
+
+/* Trip planning photo tiles */
+.planning-tiles{grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.planning-tile{position:relative;display:flex;align-items:flex-end;isolation:isolate;overflow:hidden;min-width:0;min-height:230px;padding:0;border:0;border-radius:5px 22px 5px 22px;background:#12383d;color:#fff}
+.planning-tile:before{inset:0;width:auto;height:auto;background:linear-gradient(180deg,rgba(4,20,24,.08) 5%,rgba(4,20,24,.22) 38%,rgba(4,20,24,.88) 100%);z-index:1}
+.planning-tile img{position:absolute;inset:0;z-index:0;width:100%;height:100%;object-fit:cover;transition:transform .35s ease}
+.planning-tile-content{position:relative;z-index:2;display:block;width:100%;padding:18px 16px 17px}
+.planning-tile h3{margin:0 0 7px;color:#fff;font-size:clamp(1.05rem,1.35vw,1.28rem);line-height:1.2;letter-spacing:-.02em}
+.planning-tile p{margin:0;color:rgba(255,255,255,.92);font-size:.86rem;line-height:1.45}
+.planning-tile:hover img,.planning-tile:focus-visible img{transform:scale(1.045)}
+.planning-tile:hover h3{color:#fff}
+.planning-tile:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.planning-photo-credits{display:flex;flex-wrap:wrap;gap:5px 13px;margin:9px 2px 0;color:var(--muted);font-size:.72rem;line-height:1.45}
+.planning-photo-credits a{color:inherit;text-decoration:underline;text-underline-offset:2px}
+@media(max-width:1100px){.planning-tiles{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:760px){.planning-tiles{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.planning-tile{min-height:205px}.planning-tile-content{padding:14px 12px}.planning-tile h3{font-size:1.02rem}.planning-tile p{font-size:.78rem;line-height:1.4}}
+@media(max-width:360px){.planning-tile{min-height:190px}.planning-tile-content{padding:12px 10px}.planning-tile h3{font-size:.96rem}.planning-tile p{font-size:.74rem}}
+@media(prefers-reduced-motion:reduce){.planning-tile img{transition:none}}
