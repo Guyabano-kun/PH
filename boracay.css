@@ -374,8 +374,6 @@ body.map-screen-open #back-to-top{display:none!important}
 .planning-tiles .planning-tile:before{inset:0;width:auto;height:auto;background:linear-gradient(180deg,rgba(4,20,24,.08) 5%,rgba(4,20,24,.22) 38%,rgba(4,20,24,.88) 100%);z-index:1}
 .planning-tile img{position:absolute;inset:0;z-index:0;width:100%;height:100%;object-fit:cover;transition:transform .35s ease}
 .planning-tile-content{position:relative;z-index:2;display:block;width:100%;padding:18px 16px 17px}
-.planning-transport-icons{position:absolute;z-index:2;top:13px;left:13px;right:13px;display:flex;align-items:center;justify-content:space-between;gap:7px;padding:9px 12px;border:1px solid rgba(255,255,255,.3);border-radius:999px;background:rgba(5,35,41,.66);box-shadow:0 3px 12px rgba(0,0,0,.2);backdrop-filter:blur(5px)}
-.planning-transport-icons span{display:grid;place-items:center;flex:1;min-width:0;font-size:clamp(1.25rem,2vw,1.65rem);line-height:1;filter:drop-shadow(0 1px 2px rgba(0,0,0,.25))}
 .planning-tile h3{margin:0 0 7px;color:#fff;font-size:clamp(1.05rem,1.35vw,1.28rem);line-height:1.2;letter-spacing:-.02em}
 .planning-tile p{margin:0;color:rgba(255,255,255,.92);font-size:.86rem;line-height:1.45}
 .planning-tile:hover img,.planning-tile:focus-visible img{transform:scale(1.045)}
@@ -387,3 +385,7 @@ body.map-screen-open #back-to-top{display:none!important}
 @media(max-width:760px){.planning-tiles{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.planning-tile{min-height:205px}.planning-tile-content{padding:14px 12px}.planning-tile h3{font-size:1.02rem}.planning-tile p{font-size:.78rem;line-height:1.4}}
 @media(max-width:360px){.planning-tile{min-height:190px}.planning-tile-content{padding:12px 10px}.planning-tile h3{font-size:.96rem}.planning-tile p{font-size:.74rem}}
 @media(prefers-reduced-motion:reduce){.planning-tile img{transition:none}}
+
+/* Shared route illustration */
+.planning-tile img{object-position:center top}
+.commercial-route-image{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:contain;margin-top:clamp(20px,3vw,34px);border-radius:14px;box-shadow:0 14px 34px rgba(0,0,0,.18)}
