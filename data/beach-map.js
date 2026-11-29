@@ -24,7 +24,7 @@ window.PH_BEACH_MAP = {
       "tourismProfile": "Relaxation / upscale resorts",
       "ru": "Северная часть White Beach. Самая широкая и более просторная зона, с концентрацией дорогих курортов, ресторанов и спокойных beachfront lounges. Вечерняя активность обычно ниже, чем в Station 2; это не означает полного отсутствия музыки или мероприятий.",
       "en": "Northern White Beach. The widest and more spacious section, with a concentration of upscale resorts, restaurants and quieter beachfront lounges. Evening activity is generally lower than in Station 2; this does not mean there is no music or entertainment.",
-      "sourceIds": ["SRC-009", "SRC-010", "SRC-021"]
+      "sourceIds": ["SRC-009", "SRC-010", "SRC-022"]
     },
     {
       "id": "white-beach-station-2",
@@ -46,7 +46,7 @@ window.PH_BEACH_MAP = {
       "tourismProfile": "Commercial / nightlife",
       "ru": "Центральная и наиболее оживлённая часть White Beach, район D’Mall. Здесь выше концентрация ресторанов, баров, магазинов, дайв-центров и продавцов экскурсий; вечером и ночью заметнее музыка и развлекательная активность. Это наиболее шумная из трёх станций.",
       "en": "Central and busiest section of White Beach, around D’Mall. Restaurants, bars, shops, dive centres and tour sellers are more concentrated here; music and entertainment are more noticeable in the evening and at night. This is generally the noisiest of the three stations.",
-      "sourceIds": ["SRC-009", "SRC-010", "SRC-021"]
+      "sourceIds": ["SRC-009", "SRC-010", "SRC-022"]
     },
     {
       "id": "white-beach-station-3",
@@ -68,7 +68,7 @@ window.PH_BEACH_MAP = {
       "tourismProfile": "Relaxation / budget and mid-range stays",
       "ru": "Южная часть White Beach, ближе к Angol. В целом спокойнее Station 2, с большим количеством небольших и более доступных вариантов размещения. При этом здесь есть рестораны, бары и дайв-центры: Station 3 не является полностью тихой или лишённой развлечений зоной.",
       "en": "Southern White Beach, closer to Angol. Generally quieter than Station 2, with more small and relatively affordable accommodation. Restaurants, bars and dive centres are still present, so Station 3 is not entirely quiet or devoid of entertainment.",
-      "sourceIds": ["SRC-009", "SRC-010", "SRC-021"]
+      "sourceIds": ["SRC-009", "SRC-010", "SRC-022"]
     },
     {
       "id": "bulabog",
