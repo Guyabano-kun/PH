@@ -142,4 +142,7 @@
  document.addEventListener('click',e=>{if(e.target.closest('#lang-btn'))setTimeout(()=>{document.querySelectorAll('.utility-item').forEach(c=>{const p=c.querySelector('.utility-detail');if(p&&c.getAttribute('aria-expanded')==='true')p.hidden=false})},0)});
 })();
 </script>
+<script>
+(()=>{const disclosure=document.getElementById('long-term-utilities');if(disclosure&&location.hash==='#long-term-utilities')disclosure.open=true;})();
+</script>
 </body></html>
