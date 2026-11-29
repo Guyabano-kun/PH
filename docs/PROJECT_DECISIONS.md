@@ -142,3 +142,10 @@ This is approved project scope/hierarchy, not a surveyed statement of physical b
 - The Local Services directory is a non-ranked, bilingual reference covering laundry, pharmacies, groceries, delivery and household supplies. Do not publish ratings, dynamic opening hours, prices, stock claims or availability without current primary evidence.
 - For businesses without independently verified entrance coordinates, show an area/address reference and a Google Maps name-search link only. Do not add these businesses as Leaflet markers or imply that the search result is a surveyed entrance.
 - Avoid duplicating the existing Restaurants, Connectivity, Health & Safety, Currency/ATM and Accommodation pages.
+
+
+## Boracay trip-planning visual navigation (2026-11-29)
+- The main Boracay landing page's "Plan your trip" section uses exactly four image tiles: About Boracay, How to get there, Where to stay, and Things to do.
+- Tile destinations are `places.html`, `flights.html`, `accommodation.html`, and `tours.html`.
+- Use Boracay/Caticlan-specific Wikimedia Commons photographs with visible author and license attribution. The images are decorative, lazy-loaded, and cropped with `object-fit: cover`; credit the author, link the applicable Creative Commons license, and indicate cropping.
+- Layout: four columns on desktop and two columns on tablet/mobile. Keep the existing quick links and Practical guides section separate and unchanged.
